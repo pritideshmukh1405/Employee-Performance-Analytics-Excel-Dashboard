@@ -156,7 +156,7 @@ Watch the complete project explanation video to understand the dashboard develop
 
 ## Connect With Me
 
-**LinkedIn:** www.linkedin.com/in/priti-deshmukh-80b9742b7
+**LinkedIn:** www.linkedin.com/in/priti-deshmukh14
 
 
 
